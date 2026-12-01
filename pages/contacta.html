@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacta'ns · BitForge</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-top">
+            <a class="brand" href="../index.html">BitForge</a>
+            <a class="cart-link" href="cistell.html">Cistell (3)</a>
+        </div>
+        <nav class="main-nav" aria-label="Navegació principal">
+            <a href="../index.html">Inici</a>
+            <a href="procesadors.html">Processadors</a>
+            <a href="contacta.html" class="active">Contacta'ns</a>
+        </nav>
+    </header>
+
+    <main class="contact-page">
+        <h1>Contacta'ns</h1>
+        <p class="intro">Tens algun dubte sobre un producte o una comanda? Escriu-nos i et responem en 24 hores.</p>
+
+        <form class="contact-form" action="#" method="post">
+            <fieldset>
+                <legend>Les teves dades</legend>
+
+                <label for="name">Nom i cognoms</label>
+                <input type="text" id="name" name="name">
+
+                <label for="email">Correu electrònic</label>
+                <input type="email" id="email" name="email">
+
+                <label for="phone">Telèfon (opcional)</label>
+                <input type="tel" id="phone" name="phone" placeholder="9 xifres">
+            </fieldset>
+
+            <fieldset>
+                <legend>La teva consulta</legend>
+
+                <label for="subject">Motiu del contacte</label>
+                <select id="subject" name="subject">
+                    <option>Tria un motiu</option>
+                    <option>Informació sobre un producte</option>
+                    <option>Seguiment d'una comanda</option>
+                    <option>Devolució o garantia</option>
+                </select>
+
+                <label for="order">Número de comanda (opcional)</label>
+                <input type="text" id="order" name="order" placeholder="Per exemple: BF-12345">
+
+                <p class="radio-title">Com prefereixes que et contestem?</p>
+                <div class="radio-box">
+                    <label><input type="radio" name="reply" value="email" checked> Per correu</label>
+                    <label><input type="radio" name="reply" value="phone"> Per telèfon</label>
+                </div>
+
+                <label for="message">Missatge</label>
+                <textarea id="message" name="message" placeholder="Explica'ns en què et podem ajudar..."></textarea>
+            </fieldset>
+
+            <label class="privacy">
+                <input type="checkbox" name="privacy" required>
+                He llegit i accepto la política de privacitat.
+            </label>
+
+            <div class="form-actions">
+                <button type="reset" class="button-reset">Esborra-ho tot</button>
+                <button type="submit" class="button-submit">Envia el missatge</button>
+            </div>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        © 2026 BitForge · Pàgina de pràctiques
+    </footer>
+    <script src="../js/cart.js"></script>
+</body>
+
+</html>
