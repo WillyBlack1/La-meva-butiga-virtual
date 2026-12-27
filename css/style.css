@@ -19,7 +19,7 @@ body {
 }
 
 .site-header {
-    background: #2d3d58;
+    background: #1059d7;
     color: #ffffff;
 }
 
@@ -39,7 +39,7 @@ body {
 }
 
 .brand span {
-    color: #ff5a00;
+    color: #00e1ff;
 }
 
 .cart-link {
@@ -76,7 +76,7 @@ body {
 .contact-page h1 {
     margin: 0 0 4px;
     text-align: center;
-    color: #2c3a4d;
+    color: #2c4d48;
     font-size: 22px;
 }
 
@@ -645,10 +645,16 @@ body.processors-page {
     align-items: center;
     justify-content: center;
     border-radius: 8px;
-    background: #cddcf7;
+    background: #ffffff;
     color: #6f7c91;
     font-size: 34px;
     font-weight: 700;
+}
+
+.processor-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 
 .processor-brand {
@@ -671,6 +677,28 @@ body.processors-page {
     margin-bottom: 28px;
     color: #f04400;
     font-size: 22px;
+}
+
+.processor-price strong {
+    display: block;
+}
+
+.processor-price small {
+    margin-left: 6px;
+    padding: 3px 6px;
+    border-radius: 4px;
+    background: #ffe4d6;
+    color: #c93600;
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.processor-old-price {
+    display: block;
+    margin-bottom: 2px;
+    color: #8791a0;
+    font-size: 14px;
+    text-decoration: line-through;
 }
 
 .processor-add-button {
